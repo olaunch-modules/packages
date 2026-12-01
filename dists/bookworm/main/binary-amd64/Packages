@@ -82,3 +82,24 @@ Description: OLaunch Server tools for the MCP Gateway
  beside Odoo as an outbound-only service and reads only the sources enabled
  in /etc/olaunch-server-tools/server-tools.toml.
 
+Package: olaunch-server-tools
+Architecture: amd64
+Version: 1.2.0
+Priority: optional
+Section: admin
+Maintainer: OLaunch <packages@olaunch.io>
+Installed-Size: 28706
+Depends: adduser, acl, systemd
+Filename: pool/main/o/olaunch-server-tools/olaunch-server-tools_1.2.0_amd64.deb
+Size: 15713272
+MD5sum: 6959e4ff0c0774d23face9b218a7f3bf
+SHA1: 58f32d81a1a6eec4f93b865ad0d58afc7183698f
+SHA256: bd367970131f7e5d307c099221fc562dbb91b082f2291f742933975d3b6d5710
+SHA512: d21138b77c1cf7204af928ca4ec0393db8cd7d2492f506fb9677b3af50a20e93aaa9014b193abf365e72dc33f8b11340472fa57d675d1524689fdbe6a18bad17
+Homepage: https://www.olaunch.com
+Description: OLaunch Server tools for the MCP Gateway
+ Connects an Odoo server to the OLaunch MCP Gateway with read-only status
+ and log tools (Odoo, system journal, web server and PostgreSQL). It runs
+ beside Odoo as an outbound-only service and reads only the sources enabled
+ in /etc/olaunch-server-tools/server-tools.toml.
+
