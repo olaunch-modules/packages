@@ -4,26 +4,26 @@ Hash: SHA256
 Architectures: amd64
 Codename: trixie
 Components: main
-Date: Mon, 30 Nov 2026 22:23:15 +0000
+Date: Tue, 01 Dec 2026 01:53:21 +0000
 Label: OLaunch
 Origin: OLaunch
 Suite: trixie
 MD5Sum:
- 4c055b88dfce630840cb4af689b83bed              949 main/binary-amd64/Packages
- 3c96c4db7d4ce2a67f7f49f59652cc84              609 main/binary-amd64/Packages.gz
+ 88787af7dbd6a58217454144e69f5ad9             1898 main/binary-amd64/Packages
+ dedf2533da702ffd5e1c0479e0394044              812 main/binary-amd64/Packages.gz
 SHA1:
- cd66be3c44d072bd8aeb48bdee26cb5d6b284d8b              949 main/binary-amd64/Packages
- ad136ca2e8151627ad99b60a98081be10ec96da6              609 main/binary-amd64/Packages.gz
+ b96eb41156004fb23a8ea737e5f97bf109018f1a             1898 main/binary-amd64/Packages
+ f6cbea9bd3cc00285b42fce4a7771174889decd5              812 main/binary-amd64/Packages.gz
 SHA256:
- 61f5b05cdb1aed31c645a7626744233fe381166a0c3b8f15d48ff111ef7f9944              949 main/binary-amd64/Packages
- ae2dec6f27fb7127f4943e35019f1564aea423aba7fed7844ddbbc265d5099a0              609 main/binary-amd64/Packages.gz
+ 0894b9a0ce25cadfafe0630a1c1a2a1700cec5c652802ed1e640413625364062             1898 main/binary-amd64/Packages
+ 2d2aa5bf00f72272ec7c2a325f95f69ebe86621581a797becbb0d5e4a4be3d0a              812 main/binary-amd64/Packages.gz
 SHA512:
- c4f47a01a424872f776044c0d7ee164680d56719f5486ef4706d4c92972d008a8a0fef740cb927c006346b7ecaa5fb74d4dca2793e26e97862db33471dc621e9              949 main/binary-amd64/Packages
- 86999035a2b89d2bdb558f1e70565cd7fd39b2ecdd7821f349f93b1254ddf7dd8fa79499b4a5b1b4abf77a03e1b4d9acfa768957233b16a7785c28cb9826e780              609 main/binary-amd64/Packages.gz
+ 8f6dc5ceb929ff9a323f252cc4e958844510ebe0949239c9c1dd95cae4192b715eaa9414dd926085f3b249dbd20804f88aa1b4e5bfebfa3e36c09dcf0696483b             1898 main/binary-amd64/Packages
+ 7b22144c28efc515c7543231684d83cdcfd69f80344c63ace7554cefe46e2d00165d752a92875fd534ee1c9f5673d57a50be27aa42a5126c4bfa375db3412f6f              812 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYIAB0WIQSKhcrOAWecUVoLqqwn0+J7L3ON+gUCaw33UwAKCRAn0+J7L3ON
-+ibqAQDEuyzFFxBGT9rEbeVzQG5tWmCTlVWb30YYRZUYiwRm2QD+M6Sj9ZiOtazK
-0wHnjH9+kXLHZrmgarJE2/IBTt+wRAk=
-=KFvy
+iHUEARYIAB0WIQSKhcrOAWecUVoLqqwn0+J7L3ON+gUCaw4okQAKCRAn0+J7L3ON
++hoaAQDANqMa6mwYEaRt+sF581+StvL+z/7//zuOXeO1kb4qRQEAjVKUqJGO43Px
+Vh/F+W5WiM7p962uEVJDgD8v5d7V7wo=
+=CSUV
 -----END PGP SIGNATURE-----
