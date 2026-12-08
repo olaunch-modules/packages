@@ -1,0 +1,29 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: trixie
+Components: main
+Date: Tue, 08 Dec 2026 22:18:53 +0000
+Label: OLaunch devbox
+Origin: OLaunch
+Suite: trixie
+MD5Sum:
+ a22d1d3a6b67b704539d34f0617bc3ed              985 main/binary-amd64/Packages
+ 27c372713bfaea9b6ebf3c40e1ba1161              655 main/binary-amd64/Packages.gz
+SHA1:
+ 0774a75237971850867bd5a7e55d4ef86ae4316f              985 main/binary-amd64/Packages
+ b601f0aa17517966dfeddc3fc5537bff332095d0              655 main/binary-amd64/Packages.gz
+SHA256:
+ 91c1c53d9dcf860777bbcbcf568bb4622ad9a6679efe56311878bdb05110c93d              985 main/binary-amd64/Packages
+ 83c9b7b72990b7be04d0a958b556e0424e33cd29e2bb80b5824074e54f47357b              655 main/binary-amd64/Packages.gz
+SHA512:
+ f727711d73e64186502006516d548ba1d902f92a9933374c7f90aeb22377101f39a0837fe159696d1bdf9b54f07c045bafb9aa609f65857a2af2cd4e15d22aed              985 main/binary-amd64/Packages
+ 2f499a65f98fcd9b1ec285df28db637ef8b9fdfcd48ce624a76456aba63bf2d5f96ed77bac6663ad526ecfbbcaf64ea18590e01a8b368ea18ab09f4d1fb34476              655 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQQhaDo1QFOIiG5YLJuxYZAk7G3YPwUCaxiCTQAKCRCxYZAk7G3Y
+P1/iAQC6Mg89SUGmZ1KrvvrPbODAxT6vhfZgVt70SMpkyvQ4YQD/fqJ1wzB6eWV9
+VI37L+xxrL7dt/nz0bOyyYwPIjcGrAo=
+=XxSQ
+-----END PGP SIGNATURE-----
