@@ -1,3 +1,21 @@
+Package: devboxctl
+Architecture: all
+Version: 0.3.0
+Priority: optional
+Section: admin
+Maintainer: OLaunch <packages@olaunch.io>
+Installed-Size: 4
+Depends: olaunch-devbox (= 0.3.0)
+Filename: pool/main/d/devboxctl/devboxctl_0.3.0_all.deb
+Size: 872
+MD5sum: fd2472753a3fbc283506ea09f7de298c
+SHA1: 54eca12846d13bc249c77821fb6f50aa17eaf1e6
+SHA256: 40db7190c061b900df4eeb377d79d4533b1c0907746a293f40f6cbba60d9ec97
+SHA512: 6cfbdd8bc8a3eade6defa9d2bec8de16e7eb9bdd3ab263beceafd91187509535b83e94aca7fb6512a7836f4853fcb1da887c54c7c62bf4b8aefa6e5f48c98d03
+Description: Dev containers host agent
+ Runs rootless Odoo dev containers under a dedicated unprivileged user with
+ resource budgets, idle stop and wake, and a per-container egress fence.
+
 Package: olaunch-devbox
 Architecture: all
 Version: 0.1.0
@@ -33,6 +51,26 @@ MD5sum: 706306e667dd927dd337bb53b9f2e297
 SHA1: ceb61ced715217d2d3efe79914d7923bd701b588
 SHA256: a320fca05364bbc0104645b4fbd92d9d78c2573e76a35d15175dd89c961c2c1e
 SHA512: e340d4e4a63fe7d26e8e15030fa9166a77df43277aed5bc303adfd5b2c34f6bb6c1e2bad44b8ea3de7f46aaa33cf73403474413dfdc2ebee0bdf99c181c3e268
+Homepage: https://www.olaunch.com
+Description: OLaunch dev containers host agent
+ Runs rootless Odoo dev containers under a dedicated unprivileged user with
+ resource budgets, idle stop and wake, and a per-container egress fence.
+
+Package: olaunch-devbox
+Architecture: all
+Version: 0.3.0
+Priority: optional
+Section: admin
+Maintainer: OLaunch <packages@olaunch.io>
+Installed-Size: 956
+Depends: adduser, dbus-user-session, fuse-overlayfs, iproute2, nftables, podman, python3 (>= 3.10), python3-cryptography, python3-tomli | python3 (>= 3.11), python3-websockets, slirp4netns, systemd, uidmap
+Recommends: passt
+Filename: pool/main/o/olaunch-devbox/olaunch-devbox_0.3.0_all.deb
+Size: 157522
+MD5sum: 50961be64354533278ae20b0330d2be7
+SHA1: 6ebe055fa001d96856a821e9602a5463915d91ed
+SHA256: ed954826708a129b0caa71d6503c94a3624c23ce23438d84f13aacdca2183475
+SHA512: a09fc7a7e98713d78d532f4315f6cacac5cb6cf5e42ef97694297a9cdcfd7a9c39b0bdc653de3a761c473f46d7f5ec5103ba1f17cb4bddba44591ab4591960b4
 Homepage: https://www.olaunch.com
 Description: OLaunch dev containers host agent
  Runs rootless Odoo dev containers under a dedicated unprivileged user with
