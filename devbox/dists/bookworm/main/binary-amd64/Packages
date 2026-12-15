@@ -196,3 +196,23 @@ Description: OLaunch dev containers host agent
  Runs rootless Odoo dev containers under a dedicated unprivileged user with
  resource budgets, idle stop and wake, and a per-container egress fence.
 
+Package: olaunch-devbox
+Architecture: all
+Version: 0.3.7
+Priority: optional
+Section: admin
+Maintainer: OLaunch <packages@olaunch.io>
+Installed-Size: 1136
+Depends: adduser, dbus-user-session, fuse-overlayfs, git, iproute2, nftables, openssh-client, podman, python3 (>= 3.10), python3-cryptography, python3-tomli | python3 (>= 3.11), python3-websockets, slirp4netns, systemd, uidmap
+Recommends: passt
+Filename: pool/main/o/olaunch-devbox/olaunch-devbox_0.3.7_all.deb
+Size: 186604
+MD5sum: 71459a25b200a1d999ed86b2e584bdf7
+SHA1: 907e0cdb43f23c4c6cdf1791e664064993443a5b
+SHA256: 6ca55644f1b10f85a6cfda142dd199a95ffdfdbce6ab67c1e5673b5db2e081d5
+SHA512: d8341020e5609925424fb48bce0f2f8b01a4081740f7dbb5cad5db9e16ea15a6e5f858e8034c0614c60957d225242cfd26274ecff383058e7f29c89cb7c74b8d
+Homepage: https://www.olaunch.com
+Description: OLaunch dev containers host agent
+ Runs rootless Odoo dev containers under a dedicated unprivileged user with
+ resource budgets, idle stop and wake, and a per-container egress fence.
+
